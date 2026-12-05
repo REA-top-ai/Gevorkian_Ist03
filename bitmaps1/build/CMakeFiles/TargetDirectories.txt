@@ -1,0 +1,3 @@
+/Users/cench/Desktop/study/c++/bitmap/build/CMakeFiles/bitmap.dir
+/Users/cench/Desktop/study/c++/bitmap/build/CMakeFiles/edit_cache.dir
+/Users/cench/Desktop/study/c++/bitmap/build/CMakeFiles/rebuild_cache.dir
