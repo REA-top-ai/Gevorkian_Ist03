@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(bitmaps_pt_2 LANGUAGES CXX)
+add_executable(bitmaps main.cpp)
+target_compile_features(bitmaps PRIVATE cxx_std_17)
+configure_file(demo.bmp demo.bmp COPYONLY)
